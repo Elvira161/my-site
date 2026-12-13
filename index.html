@@ -2,13 +2,70 @@
 <html>
 <head>
     <title>Мой сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            /* Вот здесь мы ставим твою картинку на фон */
+            background-image: url('photo.jpg'); /* Если назвал фото иначе, поменяй bg.jpg на свое название */
+            background-size: cover; /* Картинка заполняет весь экран */
+            background-position: center;
+            background-attachment: fixed; /* Фон не двигается при прокрутке */
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Это наша полупрозрачная карточка, чтобы текст было видно */
+        .card {
+            background: rgba(255, 228, 235, 0.85); /* Розовый полупрозрачный фон */
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            max-width: 600px;
+            backdrop-filter: blur(5px); /* Легкое размытие заднего плана под карточкой */
+        }
+
+        h1 { 
+            color: #c2185b; /* Темно-розовый цвет текста */
+            margin-top: 0;
+        }
+
+        p {
+            color: #333;
+            font-size: 18px;
+        }
+
+        /* Стили для кнопок */
+        .menu a {
+            display: inline-block;
+            margin: 10px 5px;
+            padding: 12px 24px;
+            background-color: #e91e63; /* Ярко-розовые кнопки */
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        .menu a:hover { 
+            background-color: #c2185b; 
+            transform: translateY(-3px); /* Кнопка чуть подпрыгивает при наведении */
+        }
+    </style>
 </head>
-<body style="background-color: #f0f8ff; font-family: sans-serif; text-align: center;">
-    <h1>Привет! Меня зовут Эльвира =)</h1>
-    <p>Здесь я рассказываю о том, что мне интересно.</p>
-    <hr>
-    <a href="about.html">Обо мне</a> | 
-    <a href="hobby.html">Мое хобби</a> | 
-    <a href="social.html">Соцсети</a>
+<body>
+    <div class="card">
+        <h1>Привет! Я Эльвира =)</h1>
+        <p>Здесь я рассказываю о том, что мне интересно.</p>
+        <div class="menu">
+            <a href="about.html">Обо мне</a>
+            <a href="hobby.html">Мое хобби</a>
+            <a href="social.html">Мои соцсети</a>
+        </div>
+    </div>
 </body>
 </html>
