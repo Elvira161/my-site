@@ -2,10 +2,46 @@
 <html>
 <head>
     <title>Обо мне</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffe4e1 0%, #ffb6c1 100%);
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+        }
+        h1 { color: #c2185b; }
+        p { color: #333; font-size: 18px; }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #e91e63;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        a:hover { background-color: #c2185b; }
+    </style>
 </head>
-<body style="background-color: #e6e6fa; font-family: sans-serif; text-align: center;">
-    <h1>Обо мне</h1>
-    <p>Меня зовут Эльвира, мне 18 лет, я учусь в ТГПУ на первом курсе и делаю этот сайт.</p>
-    <a href="index.html">На главную</a>
+<body>
+    <div class="card">
+        <h1>Обо мне</h1>
+        <p>Меня зовут Эльвира, мне 18 лет, я учусь в ТГПУ на первом курсе и делаю этот сайт.</p>
+        <a href="index.html">← На главную</a>
+    </div>
 </body>
 </html>
