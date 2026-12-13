@@ -20,8 +20,18 @@
             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
             text-align: center;
             max-width: 600px;
+            width: 100%;
         }
-        h1 { color: #c2185b; }
+        /* Стили для вашей фотографии */
+        .my-photo {
+            width: 150px;
+            height: 150px;
+            object-fit: cover; /* Чтобы фото не сплющилось */
+            border-radius: 50%; /* Делает фото круглым */
+            border: 4px solid #e91e63; /* Розовая рамка */
+            margin-bottom: 20px;
+        }
+        h1 { color: #c2185b; margin-top: 0;}
         p { color: #333; font-size: 18px; }
         a {
             display: inline-block;
@@ -39,6 +49,9 @@
 </head>
 <body>
     <div class="card">
+        <!-- ВАЖНО: Вместо myface.jpg напиши название своей загруженной фотографии! -->
+        <img src="myface.jpg" alt="Мое фото" class="my-photo">
+        
         <h1>Обо мне</h1>
         <p>Меня зовут Эльвира, мне 18 лет, я учусь в ТГПУ на первом курсе и делаю этот сайт.</p>
         <a href="index.html">← На главную</a>
